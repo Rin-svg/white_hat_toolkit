@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pyc
+whitehat_audit.log
+rapport_*.md

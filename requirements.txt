@@ -1,0 +1,4 @@
+requests>=2.31
+scapy>=2.5
+customtkinter>=5.2
+anthropic>=0.115
