@@ -31,6 +31,8 @@ Tous les autres modules fonctionnent avec la seule bibliothèque standard de Pyt
 
 ### 1. Interface graphique "Matrix" (recommandé)
 ```bash
+echo 'export ANTHROPIC_API_KEY="sk-ant-ta-cle-ici"' >> ~/.bashrc
+source ~/.bashrc
 python3 gui.py
 ```
 Terminal noir, texte vert, pluie de caractères animée en en-tête — familier à toute
